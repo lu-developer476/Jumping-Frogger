@@ -12,3 +12,5 @@
 
 
 @media (min-width:981px){.app-shell,.ranking-shell{height:calc(100dvh - 66px);min-height:0}}
+
+.ranking-shell .top-bar{min-height:76px}
