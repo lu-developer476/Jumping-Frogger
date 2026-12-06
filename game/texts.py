@@ -1,8 +1,6 @@
 UI_TEXTS = {
     "app": {
         "name": "Frogger Rally",
-        "tagline": "La rana del bosque",
-        "footer": "© 2026 Todos los derechos reservados • Built with Python & Django • UX/UI Interface • Deployed on Render ®",
     },
     "index": {
         "meta_description": "Frogger Rally: aventura arcade con estética de quest, reflejos, estrategia y acción en cada cruce.",

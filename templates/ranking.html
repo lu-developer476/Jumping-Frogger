@@ -11,7 +11,7 @@
 <body>
   <main class="app-shell ranking-shell" aria-label="{{ texts.ranking.main_aria }}">
     <section class="top-bar" aria-label="{{ texts.ranking.topbar_aria }}">
-      <div class="brand-lockup" aria-label="{{ texts.index.brand_aria }}"><span class="brand-icon">🐸</span><span><strong>{{ texts.app.name }}</strong><small>{{ texts.app.tagline }}</small></span></div>
+      <div class="brand-lockup" aria-label="{{ texts.index.brand_aria }}"><span class="brand-icon">🐸</span><span><strong>{{ texts.app.name }}</strong></span></div>
       <nav class="nav-links" aria-label="{{ texts.ranking.nav_aria }}"><a href="{% url 'index' %}">{{ texts.ranking.back_link }}</a></nav>
     </section>
     <section class="ranking-card">
@@ -21,7 +21,7 @@
       <div class="ranking-list"><span>{{ texts.ranking.best_local }}</span><strong id="rankingBest">0</strong></div>
     </section>
   </main>
-  <footer class="site-footer">{{ texts.app.footer }}</footer>
+  <footer class="site-footer">© {% now "Y" %} Todos los derechos reservados - Diseño y Programación realizado por <a href="https://www.linkedin.com/in/l-montenegro/" target="_blank" rel="noopener noreferrer">Lucas Montenegro</a> ®</footer>
   <script>
     document.querySelector('#rankingBest').textContent = localStorage.getItem('froggerBest') || '0';
   </script>
